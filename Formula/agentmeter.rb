@@ -1,8 +1,8 @@
 class Agentmeter < Formula
   desc "Monitor coding-agent usage limits from one CLI"
   homepage "https://github.com/yoophi/agentmeter"
-  url "https://github.com/yoophi/agentmeter/archive/refs/tags/2026.11.1.tar.gz"
-  sha256 "9a29f401789c6d7ac82da1ef086f0e4fd83cebef6a837e265297dc10e4dcf16d"
+  url "https://github.com/yoophi/agentmeter/archive/refs/tags/2026.11.2.tar.gz"
+  sha256 "a8a4d6655af6339d59d160f994f3d70053e11734d79b8e38388e77c03708b11b"
 
   depends_on "rust" => :build
 
