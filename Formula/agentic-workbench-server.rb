@@ -1,8 +1,8 @@
 class AgenticWorkbenchServer < Formula
   desc "Local server that runs coding agents for Agentic Workbench chat apps"
   homepage "https://github.com/yoophi/agentic-workspace"
-  url "https://github.com/yoophi/agentic-workspace/archive/refs/tags/server-v2026.12.1.tar.gz"
-  sha256 "6d442361d0d45e1f556b9d4ae225e5a036214dbbafdd626625a3c69808808dd9"
+  url "https://github.com/yoophi/agentic-workspace/archive/refs/tags/server-v2026.12.2.tar.gz"
+  sha256 "f11572e0fd2f0b6963ed04166f03825d78fadc68ae10788802b38eedf83f51b2"
 
   depends_on "rust" => :build
   depends_on :macos
