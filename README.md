@@ -87,6 +87,19 @@ Keep the bootstrap token for restarts. `td` connects with
 brew update && brew upgrade yoophi/tap/td-backend
 ```
 
+## agentic-workbench-server
+
+The local server that runs coding agents for apps built on
+[Agentic Workbench](https://github.com/yoophi/agentic-workspace), without the desktop app.
+macOS only, built from source. Releases use the `server-vYYYY.M.PATCH` tags.
+
+```bash
+brew install yoophi/tap/agentic-workbench-server
+```
+
+Apps start it when they need it and it stops when idle, so there is no service to run.
+Agents run through `npx`, so chat also needs Node.js.
+
 ## agentmeter
 
 ```bash
